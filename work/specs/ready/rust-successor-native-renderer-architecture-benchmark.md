@@ -155,3 +155,4 @@ open questions, and EMIT:
   force-resolved at idea time nor left to drift. It is the honest home for the
   "decided empirically at native-renderer spec time" deferral in the original
   idea.
+- Blood Browser (a from-scratch engine in the Blood language) was assessed by reading only and is NOT added as a candidate; the reasons, and what a spike would have to show, are in `work/notes/findings/blood-browser-as-a-render-engine-2026-12-26.md`.
